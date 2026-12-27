@@ -1,0 +1,14 @@
+{
+  "name": "锦绣舆图",
+  "short_name": "锦绣舆图",
+  "description": "一片一片接成一张锦绣山河。2 到 12 人，在线同桌，也能和电脑下。",
+  "lang": "zh-CN",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#12293f",
+  "theme_color": "#12293f",
+  "icons": [
+    { "src": "./icon.svg", "type": "image/svg+xml", "sizes": "any" },
+    { "src": "./icon-512.png", "type": "image/png", "sizes": "512x512" }
+  ]
+}
